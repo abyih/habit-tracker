@@ -34,7 +34,6 @@ require_once 'header.php';
     <div class="col-12 mb-4">
         <h2 class="fw-bold">Welcome back, <span class="text-primary"><?php echo $_SESSION['user_name']; ?></span>
         </h2>
-        <!-- <p class="text-muted">Here's a quick look at your habit-tracking progress.</p> -->
     </div>
 </div>
 
@@ -67,7 +66,7 @@ require_once 'header.php';
             <div class="col-sm-12 col-md-4">
                 <div class="card border p-3 text-center">
                     <p class="text-muted mb-1 small uppercase">Total Logs</p>
-                    <h3 class="fw-bold mb-0 text-success"><?php echo $totalCompletions['total']; ?></h3>
+                    <h3 class="fw-bold mb-0"><?php echo $totalCompletions['total']; ?></h3>
                 </div>
             </div>
             <div class="col-12">
